@@ -12,28 +12,28 @@ export const ProductList = () => {
           <div className="row">
 
             <ProductCard 
-              imagen="/img/wh-ch520_black.webp"
+              imagen="./img/wh-ch520_black.webp"
               nombre="Auriculares Bluetooth"
               precio="159.900"
               estado="En stock"
             />
 
             <ProductCard 
-              imagen="/img/fizzpro.png"
+              imagen="./img/fizzpro.png"
               nombre="Teclado Mecánico"
               precio="249.000"
               estado="Pocas unidades"
             />
 
             <ProductCard 
-              imagen="/img/vipermini.jpg"
+              imagen="./img/vipermini.jpg"
               nombre="Mouse alambrico"
               precio="49.900"
               estado="En stock"
             />
 
             <ProductCard 
-              imagen="/img/camara.webp"
+              imagen="./img/camara.webp"
               nombre="Cámara Compacta"
               precio="1.099.000"
               estado="Agotado"
