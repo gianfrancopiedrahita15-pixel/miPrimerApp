@@ -4,7 +4,7 @@ export const ProductCard = ({ imagen, nombre, precio, estado }) => {
       <div className="card h-100 shadow-sm">
 
         <img
-          src={imagen}
+          src={import.meta.env.BASE_URL + imagen}
           className="card-img-top"
           alt={nombre}
         />
